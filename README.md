@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# 🌍 Jeopolitik Fay Hatları (Geopolitical Faultlines)
 
 > **Dünya siyasetini yapısal bir mercekle okumak, aktif savaşları haritalandırmak, potansiyel parlama noktalarını (flashpoints) erken tespit etmek ve olası küresel/bölgesel sonuçları çok boyutlu senaryolarla modellemek için oluşturulmuş açık kaynaklı araştırma ve strateji deposu.**
